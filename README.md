@@ -1,6 +1,6 @@
-# 🚘 AURA — Beyond the Drive
 
-<h1 align="center">AURA — BEYOND THE DRIVE</h1>
+<h1 align="center">🚘 AURA — Beyond the Drive
+</h1>
 
 <p align="center">
   A Premium Luxury Automotive Experience
