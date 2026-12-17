@@ -134,12 +134,10 @@ Frontend Web Developer | Geography Graduate | Pakistan
 Passionate about building modern, responsive, interactive, and visually engaging web experiences.
 
 - GitHub: [@UfaqFatima786](https://github.com/UfaqFatima786)
-- LinkedIn: [Syeda Ufaq Fatima](https://www.linkedin.com/in/syeda-ufaq-fatima-237062385/)
-
 ---
 
 <p align="center">
-  Designed & Developed with ❤️ by UfaqFatima
+  Designed & Developed with ❤️ by Ufaq Fatima
 </p>
 
 <p align="center">
